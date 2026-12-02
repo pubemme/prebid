@@ -1,0 +1,1 @@
+(self.pbjsPMChunk=self.pbjsPMChunk||[]).push([[762],{4538(t,n,o){function r(t=window){let n;try{n=t.top.history.length}catch(t){n=void 0}return n}function e(t=window){let n;try{n=t.top.navigator.hardwareConcurrency}catch(t){n=void 0}return n}function i(t=window){let n;try{n=t.top.navigator.deviceMemory}catch(t){n=void 0}return n}o.d(n,{GA:()=>r,iz:()=>e,qM:()=>i})}}]);
